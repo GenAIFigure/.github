@@ -1,0 +1,53 @@
+name: Latest articles
+
+on:
+  schedule:
+    - cron: "5 19 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: latest-articles
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  update:
+    # ubuntu-24.04 ships Python 3.12 as python3.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      DEFAULT_BRANCH: ${{ github.event.repository.default_branch || github.ref_name }}
+    steps:
+      - name: Check out the default branch
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ env.DEFAULT_BRANCH }}
+
+      - name: Run the unit tests
+        run: |
+          python3 --version
+          python3 -m unittest discover -s tests -v
+
+      - name: Update the latest articles block
+        run: python3 scripts/update_latest_articles.py
+
+      - name: Commit and push when the README changed
+        env:
+          COMMIT_NAME: ${{ vars.PROFILE_COMMIT_NAME || 'Sritharan K' }}
+          COMMIT_EMAIL: ${{ vars.PROFILE_COMMIT_EMAIL || 'hello@skengineer.be' }}
+        run: |
+          if git diff --quiet -- profile/README.md; then
+            echo "No change in profile/README.md"
+            exit 0
+          fi
+          git config user.name "$COMMIT_NAME"
+          git config user.email "$COMMIT_EMAIL"
+          git add -- profile/README.md
+          git commit -m "Update the latest articles" -- profile/README.md
+          git push origin "HEAD:refs/heads/$DEFAULT_BRANCH"

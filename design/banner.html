@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GenAI Figure banner</title>
+<!--
+  Profile banner of the GenAI Figure organisation. One template, two themes:
+  banner.html?theme=light (default) and banner.html?theme=dark.
+  render-banner.mjs serves this folder and the Geist font files, then writes
+  the PNGs. Colours are the theme tokens of the site (src/app/globals.css).
+  The logo is logo.png, the approved artwork, only cropped to its visible
+  area and scaled. It is never redrawn or recoloured.
+-->
+<style>
+  @font-face { font-family: "Geist"; src: url("fonts/Geist-Regular.woff2") format("woff2"); font-weight: 400; }
+  @font-face { font-family: "Geist"; src: url("fonts/Geist-Medium.woff2") format("woff2"); font-weight: 500; }
+  @font-face { font-family: "Geist"; src: url("fonts/Geist-SemiBold.woff2") format("woff2"); font-weight: 600; }
+
+  :root {
+    --canvas: #fafcfa;
+    --grid: #edf2ee;
+    --text: #14221a;
+    --secondary: #52635a;
+    --subtle: #65786d;
+    --border: #dce5de;
+    --accent: #167b40;
+    --logo-backing: transparent;
+    --flag-edge: transparent;
+  }
+  :root[data-theme="dark"] {
+    --canvas: #090d0b;
+    --grid: #16221b;
+    --text: #f1f5f1;
+    --secondary: #a5b3aa;
+    --subtle: #81988a;
+    --border: #29372e;
+    --accent: #4ade80;
+    --logo-backing: #eef3ee;
+    --flag-edge: #5d7366;
+  }
+
+  html, body { margin: 0; padding: 0; background: transparent; }
+
+  .banner {
+    position: relative;
+    box-sizing: border-box;
+    width: 1000px;
+    height: 260px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+    background-color: var(--canvas);
+    background-image:
+      linear-gradient(to right, var(--grid) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--grid) 1px, transparent 1px);
+    background-size: 40px 40px;
+    background-position: -1px -1px;
+    font-family: "Geist", sans-serif;
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    padding: 0 40px 0 34px;
+    gap: 36px;
+  }
+
+  .logo {
+    flex: none;
+    position: relative;
+    width: 180px;
+    height: 180px;
+    border-radius: 24px;
+    background: var(--logo-backing);
+  }
+  .logo .art {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+  :root[data-theme="dark"] .logo .art { inset: 13px; }
+  .logo img { position: absolute; display: block; }
+
+  .text { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+
+  .title {
+    margin: 0;
+    font-weight: 600;
+    font-size: 80px;
+    line-height: 1;
+    letter-spacing: -0.035em;
+  }
+  .slogan {
+    margin: 12px 0 0;
+    font-weight: 400;
+    font-size: 37px;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    color: var(--secondary);
+  }
+  .rule {
+    position: relative;
+    margin: 18px 0 16px;
+    height: 1px;
+    background: var(--border);
+  }
+  .rule::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: -1px;
+    width: 72px;
+    height: 3px;
+    background: var(--accent);
+  }
+  .meta {
+    display: flex;
+    align-items: center;
+    font-size: 36px;
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+    font-weight: 500;
+    white-space: nowrap;
+  }
+  .meta .where { display: inline-flex; align-items: center; gap: 14px; color: var(--text); }
+  .flag { display: block; width: 39px; height: 26px; flex: none; }
+</style>
+</head>
+<body>
+  <div class="banner" id="banner">
+    <div class="logo"><div class="art"><img id="logo" src="logo.png" alt=""></div></div>
+    <div class="text">
+      <h1 class="title">GenAI Figure</h1>
+      <p class="slogan">Intelligence Beyond Boundaries.</p>
+      <div class="rule"></div>
+      <div class="meta">
+        <span class="where">
+          <svg class="flag" viewBox="0 0 30 20" aria-hidden="true">
+            <rect x="0" y="0" width="10" height="20" fill="#000000"/>
+            <rect x="10" y="0" width="10" height="20" fill="#FDDA24"/>
+            <rect x="20" y="0" width="10" height="20" fill="#EF3340"/>
+            <path d="M10 0.5H0.5V19.5H10" fill="none" stroke="var(--flag-edge)" stroke-width="1"/>
+          </svg>
+          Based in Belgium
+        </span>
+      </div>
+    </div>
+  </div>
+<script>
+  // Theme from the query string: ?theme=dark, anything else is light.
+  const theme = new URLSearchParams(location.search).get("theme") === "dark" ? "dark" : "light";
+  document.documentElement.dataset.theme = theme;
+
+  // Crop the logo to its visible area (alpha above 1, the trim the site uses)
+  // and scale it to fit its box. Only position and size are set: the pixels
+  // are the file's own.
+  async function placeLogo() {
+    const img = document.getElementById("logo");
+    await img.decode();
+    const w = img.naturalWidth, h = img.naturalHeight;
+    const canvas = document.createElement("canvas");
+    canvas.width = w; canvas.height = h;
+    const ctx = canvas.getContext("2d");
+    ctx.drawImage(img, 0, 0);
+    const data = ctx.getImageData(0, 0, w, h).data;
+    let x0 = w, y0 = h, x1 = -1, y1 = -1;
+    for (let y = 0; y < h; y++) {
+      for (let x = 0; x < w; x++) {
+        if (data[(y * w + x) * 4 + 3] > 1) {
+          if (x < x0) x0 = x; if (x > x1) x1 = x;
+          if (y < y0) y0 = y; if (y > y1) y1 = y;
+        }
+      }
+    }
+    const bw = x1 - x0 + 1, bh = y1 - y0 + 1;
+    const box = img.parentElement.getBoundingClientRect();
+    const scale = Math.min(box.width / bw, box.height / bh);
+    img.style.width = `${w * scale}px`;
+    img.style.height = `${h * scale}px`;
+    img.style.left = `${(box.width - bw * scale) / 2 - x0 * scale}px`;
+    img.style.top = `${(box.height - bh * scale) / 2 - y0 * scale}px`;
+    return { x0, y0, x1, y1, scale };
+  }
+
+  window.bannerReady = Promise.all([document.fonts.ready, placeLogo()]).then(([, crop]) => crop);
+</script>
+</body>
+</html>

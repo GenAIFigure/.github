@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>GenAI Figure</title>
+    <link>https://www.genaifigure.com/</link>
+    <description>An independent, founder-led publication on AI technology and engineering: insights, deep dives, practical implementations and selected open source.</description>
+    <language>en</language>
+    <lastBuildDate>Sun, 29 Nov 2026 07:30:00 GMT</lastBuildDate>
+    <atom:link href="https://www.genaifigure.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The Agent Framework PyPI compromise: check your environments and harden installs</title>
+      <link>https://www.genaifigure.com/articles/agent-framework-pypi-compromise-check-and-harden</link>
+      <guid isPermaLink="true">https://www.genaifigure.com/articles/agent-framework-pypi-compromise-check-and-harden</guid>
+      <pubDate>Sun, 29 Nov 2026 07:30:00 GMT</pubDate>
+      <description>Two unauthorized agent-framework releases on PyPI ran code at every Python start through a .pth file. How that works, a stdlib script to check environments, lockfiles and caches, and the install settings that keep such a release out.</description>
+      <category>Developer Tools</category>
+      <category>supply chain security</category>
+      <category>Python</category>
+      <category>PyPI</category>
+      <category>security</category>
+      <category>Microsoft Agent Framework</category>
+      <category>incident response</category>
+      <dc:creator>Sritharan K</dc:creator>
+    </item>
+    <item>
+      <title>Inkling 2 Mini on a 32 GB laptop, measured</title>
+      <link>https://www.genaifigure.com/articles/inkling-2-mini-measured-on-a-32-gb-laptop</link>
+      <guid isPermaLink="true">https://www.genaifigure.com/articles/inkling-2-mini-measured-on-a-32-gb-laptop</guid>
+      <pubDate>Sat, 28 Nov 2026 18:30:00 GMT</pubDate>
+      <description>The vendor says Inkling 2 Mini runs on a 32 GB Apple silicon Mac. I measured it on an M2 Pro with Ollama: load time, prefill and decode speed, memory pressure, and the context length where it stops working.</description>
+      <category>AI &amp; LLMs</category>
+      <category>local inference</category>
+      <category>Ollama</category>
+      <category>Apple silicon</category>
+      <category>open weights</category>
+      <category>mixture of experts</category>
+      <category>speculative decoding</category>
+      <category>KV cache</category>
+      <category>benchmarking</category>
+      <dc:creator>Sritharan K</dc:creator>
+    </item>
+    <item>
+      <title>Inkling 2 Mini: a looped open-weights model on a 32 GB laptop</title>
+      <link>https://www.genaifigure.com/articles/inkling-2-mini-looped-open-weights-model</link>
+      <guid isPermaLink="true">https://www.genaifigure.com/articles/inkling-2-mini-looped-open-weights-model</guid>
+      <pubDate>Fri, 27 Nov 2026 11:30:00 GMT</pubDate>
+      <description>Thinking Machines released Inkling 2 Mini under Apache 2.0: a 26.4B mixture-of-experts model that runs its middle layers three times per token. What looping is, why the model fits on a 32 GB machine, and how to run it.</description>
+      <category>AI &amp; LLMs</category>
+      <category>open weights</category>
+      <category>mixture of experts</category>
+      <category>looped transformers</category>
+      <category>local inference</category>
+      <category>quantization</category>
+      <category>Ollama</category>
+      <category>vLLM</category>
+      <dc:creator>Sritharan K</dc:creator>
+    </item>
+    <item>
+      <title>Kinference: an open-source control plane for vLLM on Kubernetes</title>
+      <link>https://www.genaifigure.com/articles/kinference-vllm-control-plane-kubernetes</link>
+      <guid isPermaLink="true">https://www.genaifigure.com/articles/kinference-vllm-control-plane-kubernetes</guid>
+      <pubDate>Fri, 27 Nov 2026 07:30:00 GMT</pubDate>
+      <description>Kinference puts one policy-driven endpoint in front of your vLLM pods, routes each request by predicted time to first token and tracks tokens per tenant. What works in the alpha today, and what is still planned.</description>
+      <category>AI Infrastructure &amp; Cloud</category>
+      <category>Kinference</category>
+      <category>vLLM</category>
+      <category>Kubernetes</category>
+      <category>LLM serving</category>
+      <category>Gateway API</category>
+      <category>KV cache</category>
+      <category>multi tenancy</category>
+      <dc:creator>Sritharan K</dc:creator>
+    </item>
+    <item>
+      <title>Token budgets per tenant: a small gateway in front of a shared model endpoint</title>
+      <link>https://www.genaifigure.com/articles/token-budgets-per-tenant-llm-gateway</link>
+      <guid isPermaLink="true">https://www.genaifigure.com/articles/token-budgets-per-tenant-llm-gateway</guid>
+      <pubDate>Thu, 26 Nov 2026 13:00:00 GMT</pubDate>
+      <description>Several teams share one model endpoint. A gateway of about 170 lines of standard-library Python gives each tenant a token rate and a daily budget, refuses with 429 or 403, and keeps a ledger per request.</description>
+      <category>AI Infrastructure &amp; Cloud</category>
+      <category>LLM gateway</category>
+      <category>rate limiting</category>
+      <category>token budgets</category>
+      <category>multi tenancy</category>
+      <category>cost control</category>
+      <category>Python</category>
+      <dc:creator>Sritharan K</dc:creator>
+    </item>
+    <item>
+      <title>The agent loop: how a tool-using agent plans, acts and observes</title>
+      <link>https://www.genaifigure.com/articles/how-a-tool-using-agent-works</link>
+      <guid isPermaLink="true">https://www.genaifigure.com/articles/how-a-tool-using-agent-works</guid>
+      <pubDate>Thu, 26 Nov 2026 10:00:00 GMT</pubDate>
+      <description>How a tool-using LLM agent runs, message by message: tool definitions, argument validation, stop conditions, parallel calls, errors and retries, context growth, safety, tracing and the failure modes to look for.</description>
+      <category>Agentic AI</category>
+      <category>agents</category>
+      <category>tool calling</category>
+      <category>function calling</category>
+      <category>LLM</category>
+      <category>orchestration</category>
+      <category>JSON Schema</category>
+      <dc:creator>Sritharan K</dc:creator>
+    </item>
+    <item>
+      <title>Foundry after Ignite 2026: AI Gateway, model router and Foundry IQ</title>
+      <link>https://www.genaifigure.com/articles/foundry-ignite-2026-ai-gateway-model-router-foundry-iq</link>
+      <guid isPermaLink="true">https://www.genaifigure.com/articles/foundry-ignite-2026-ai-gateway-model-router-foundry-iq</guid>
+      <pubDate>Thu, 26 Nov 2026 07:30:00 GMT</pubDate>
+      <description>What a builder can use in production now and what is still preview after Ignite 2026: AI Gateway, model router and Foundry IQ, with one status table and a runnable routing example.</description>
+      <category>AI Infrastructure &amp; Cloud</category>
+      <category>Microsoft Foundry</category>
+      <category>Azure</category>
+      <category>AI Gateway</category>
+      <category>model router</category>
+      <category>Foundry IQ</category>
+      <category>agentic retrieval</category>
+      <category>RAG</category>
+      <dc:creator>Sritharan K</dc:creator>
+    </item>
+    <item>
+      <title>A resilient model client: timeouts, retries, a circuit breaker and fallback</title>
+      <link>https://www.genaifigure.com/articles/resilient-model-client-retries-circuit-breaker-fallback</link>
+      <guid isPermaLink="true">https://www.genaifigure.com/articles/resilient-model-client-retries-circuit-breaker-fallback</guid>
+      <pubDate>Wed, 25 Nov 2026 13:00:00 GMT</pubDate>
+      <description>Build a client for model provider calls in standard-library Python that copes with 429s, 5xx errors, slow answers and outages, and measure four versions of it against two stub providers.</description>
+      <category>Software Architecture</category>
+      <category>resilience</category>
+      <category>retries</category>
+      <category>circuit breaker</category>
+      <category>rate limiting</category>
+      <category>Python</category>
+      <category>LLM</category>
+      <dc:creator>Sritharan K</dc:creator>
+    </item>
+    <item>
+      <title>Retrieval-augmented generation end to end: from documents to grounded answers</title>
+      <link>https://www.genaifigure.com/articles/retrieval-augmented-generation-end-to-end</link>
+      <guid isPermaLink="true">https://www.genaifigure.com/articles/retrieval-augmented-generation-end-to-end</guid>
+      <pubDate>Wed, 25 Nov 2026 10:00:00 GMT</pubDate>
+      <description>How a RAG system works from ingestion to a cited answer: parsing, chunking, lexical and vector indexes, rank fusion, reranking, context assembly, evaluation and the failure modes to debug.</description>
+      <category>Retrieval &amp; Knowledge Systems</category>
+      <category>RAG</category>
+      <category>retrieval</category>
+      <category>embeddings</category>
+      <category>hybrid search</category>
+      <category>reranking</category>
+      <category>LLM</category>
+      <category>evaluation</category>
+      <dc:creator>Sritharan K</dc:creator>
+    </item>
+    <item>
+      <title>Human approval in the OpenAI Agents SDK: pause, approve, resume</title>
+      <link>https://www.genaifigure.com/articles/openai-agents-sdk-human-approval-resumable-runs</link>
+      <guid isPermaLink="true">https://www.genaifigure.com/articles/openai-agents-sdk-human-approval-resumable-runs</guid>
+      <pubDate>Wed, 25 Nov 2026 07:30:00 GMT</pubDate>
+      <description>How a tool asks for approval in the OpenAI Agents SDK, how a paused run is saved as JSON and resumed in another process, and what v0.25.0 and v0.26.0 changed in November 2026.</description>
+      <category>Agentic AI</category>
+      <category>OpenAI Agents SDK</category>
+      <category>human in the loop</category>
+      <category>agents</category>
+      <category>tool calling</category>
+      <category>Python</category>
+      <dc:creator>Sritharan K</dc:creator>
+    </item>
+    <item>
+      <title>Tracing AI agents with the new OpenTelemetry GenAI conventions v0.1.0</title>
+      <link>https://www.genaifigure.com/articles/opentelemetry-genai-conventions-agent-tracing</link>
+      <guid isPermaLink="true">https://www.genaifigure.com/articles/opentelemetry-genai-conventions-agent-tracing</guid>
+      <pubDate>Tue, 24 Nov 2026 07:30:00 GMT</pubDate>
+      <description>The GenAI semantic conventions now ship from their own repository. What v0.1.0 changes, what a traced agent request looks like, and a small Python example you can run.</description>
+      <category>Agentic AI</category>
+      <category>OpenTelemetry</category>
+      <category>observability</category>
+      <category>tracing</category>
+      <category>agents</category>
+      <category>MCP</category>
+      <dc:creator>Sritharan K</dc:creator>
+    </item>
+    <item>
+      <title>Foundry Managed Compute: open models on dedicated GPUs in an EU data zone</title>
+      <link>https://www.genaifigure.com/articles/foundry-managed-compute-open-models-dedicated-gpus</link>
+      <guid isPermaLink="true">https://www.genaifigure.com/articles/foundry-managed-compute-open-models-dedicated-gpus</guid>
+      <pubDate>Mon, 23 Nov 2026 07:30:00 GMT</pubDate>
+      <description>Managed Compute in Microsoft Foundry is generally available. How it hosts open models on dedicated GPUs, how a Data Zone deployment keeps processing in the EU, what a GPU hour costs, and when running vLLM yourself still wins.</description>
+      <category>AI Infrastructure &amp; Cloud</category>
+      <category>Azure</category>
+      <category>Microsoft Foundry</category>
+      <category>managed compute</category>
+      <category>open models</category>
+      <category>GPU</category>
+      <category>LLM serving</category>
+      <category>data residency</category>
+      <dc:creator>Sritharan K</dc:creator>
+    </item>
+    <item>
+      <title>Tool retrieval: stop sending 200 tool schemas on every call</title>
+      <link>https://www.genaifigure.com/articles/tool-retrieval-defer-loading-tool-search</link>
+      <guid isPermaLink="true">https://www.genaifigure.com/articles/tool-retrieval-defer-loading-tool-search</guid>
+      <pubDate>Sun, 22 Nov 2026 07:30:00 GMT</pubDate>
+      <description>The Gemini Interactions API can now defer tool schemas and load them on demand with tool_search. How server and client mode work, what they cost, and a runnable client-side search.</description>
+      <category>Agentic AI</category>
+      <category>tool calling</category>
+      <category>tool search</category>
+      <category>Gemini</category>
+      <category>MCP</category>
+      <category>agents</category>
+      <category>context engineering</category>
+      <dc:creator>Sritharan K</dc:creator>
+    </item>
+    <item>
+      <title>Your agent is not a security boundary: a policy layer between agents and tools</title>
+      <link>https://www.genaifigure.com/articles/agent-gateway-policy-layer-agents-tools</link>
+      <guid isPermaLink="true">https://www.genaifigure.com/articles/agent-gateway-policy-layer-agents-tools</guid>
+      <pubDate>Sat, 21 Nov 2026 07:30:00 GMT</pubDate>
+      <description>An agent decides which tool to call, but it should not decide whether that call is allowed. The pattern of a policy layer between agents and tools, how Agent Gateway for GKE and Foundry tool policy provide it, and a Python check you can run.</description>
+      <category>Agentic AI</category>
+      <category>agents</category>
+      <category>security</category>
+      <category>authorization</category>
+      <category>MCP</category>
+      <category>Kubernetes</category>
+      <category>prompt injection</category>
+      <dc:creator>Sritharan K</dc:creator>
+    </item>
+    <item>
+      <title>Measuring agent reliability with pass@k and pass^k in Google ADK 2.15</title>
+      <link>https://www.genaifigure.com/articles/agent-reliability-pass-at-k-google-adk</link>
+      <guid isPermaLink="true">https://www.genaifigure.com/articles/agent-reliability-pass-at-k-google-adk</guid>
+      <pubDate>Fri, 20 Nov 2026 07:30:00 GMT</pubDate>
+      <description>One green eval run says little about an agent. What pass@k and pass^k measure, how ADK 2.15 reports them, and a small Python example that computes both.</description>
+      <category>AI Evaluation</category>
+      <category>agents</category>
+      <category>evaluation</category>
+      <category>reliability</category>
+      <category>Google ADK</category>
+      <category>pass@k</category>
+      <category>testing</category>
+      <dc:creator>Sritharan K</dc:creator>
+    </item>
+    <item>
+      <title>A2A in Microsoft Foundry: connecting agents across platforms</title>
+      <link>https://www.genaifigure.com/articles/a2a-in-microsoft-foundry</link>
+      <guid isPermaLink="true">https://www.genaifigure.com/articles/a2a-in-microsoft-foundry</guid>
+      <pubDate>Thu, 19 Nov 2026 07:30:00 GMT</pubDate>
+      <description>The A2A tool in Foundry Agent Service is generally available on A2A 1.0. How a Foundry agent calls an agent on another platform, what the agent card and the task look like, and a small A2A agent you can run.</description>
+      <category>Agentic AI</category>
+      <category>A2A</category>
+      <category>agents</category>
+      <category>Microsoft Foundry</category>
+      <category>Azure</category>
+      <category>interoperability</category>
+      <category>multi agent</category>
+      <dc:creator>Sritharan K</dc:creator>
+    </item>
+    <item>
+      <title>Cheaper inference when you can wait: Google Deferred tier and OpenAI completion windows</title>
+      <link>https://www.genaifigure.com/articles/deferred-inference-google-deferred-tier-openai-windows</link>
+      <guid isPermaLink="true">https://www.genaifigure.com/articles/deferred-inference-google-deferred-tier-openai-windows</guid>
+      <pubDate>Wed, 18 Nov 2026 11:30:00 GMT</pubDate>
+      <description>Google and OpenAI both shipped discounted tiers for model calls that may finish hours later. What they cost, how to submit and collect, and when waiting pays off.</description>
+      <category>AI Infrastructure &amp; Cloud</category>
+      <category>inference</category>
+      <category>cost optimization</category>
+      <category>Gemini</category>
+      <category>OpenAI</category>
+      <category>agents</category>
+      <category>async</category>
+      <dc:creator>Sritharan K</dc:creator>
+    </item>
+    <item>
+      <title>Moving tool-using apps to GPT-6.2 and the Responses API</title>
+      <link>https://www.genaifigure.com/articles/gpt-6-2-responses-api-tool-calling-migration</link>
+      <guid isPermaLink="true">https://www.genaifigure.com/articles/gpt-6-2-responses-api-tool-calling-migration</guid>
+      <pubDate>Wed, 18 Nov 2026 07:30:00 GMT</pubDate>
+      <description>GPT-6.2 Astra and Sol call tools only through the Responses API. What changed on 17 November 2026, how the tool loop maps from Chat Completions, and which edits now cost you the model&apos;s reasoning.</description>
+      <category>AI &amp; LLMs</category>
+      <category>OpenAI</category>
+      <category>GPT-6.2</category>
+      <category>Responses API</category>
+      <category>tool calling</category>
+      <category>function calling</category>
+      <category>migration</category>
+      <category>prompt caching</category>
+      <dc:creator>Sritharan K</dc:creator>
+    </item>
+    <item>
+      <title>Upgrading to vLLM 0.34: automatic KV cache sizing and what breaks</title>
+      <link>https://www.genaifigure.com/articles/vllm-0-34-upgrade-kv-cache-sizing</link>
+      <guid isPermaLink="true">https://www.genaifigure.com/articles/vllm-0-34-upgrade-kv-cache-sizing</guid>
+      <pubDate>Tue, 17 Nov 2026 07:30:00 GMT</pubDate>
+      <description>vLLM 0.34 sizes the KV cache from memory measured after warmup, moves the default block size to 64 and removes Model Runner V1. What changes, what breaks and what to test before you upgrade.</description>
+      <category>AI Infrastructure &amp; Cloud</category>
+      <category>vLLM</category>
+      <category>LLM serving</category>
+      <category>KV cache</category>
+      <category>GPU</category>
+      <category>inference</category>
+      <dc:creator>Sritharan K</dc:creator>
+    </item>
+    <item>
+      <title>Stateless MCP servers on AWS AgentCore Runtime</title>
+      <link>https://www.genaifigure.com/articles/stateless-mcp-servers-aws-agentcore-runtime</link>
+      <guid isPermaLink="true">https://www.genaifigure.com/articles/stateless-mcp-servers-aws-agentcore-runtime</guid>
+      <pubDate>Mon, 16 Nov 2026 07:30:00 GMT</pubDate>
+      <description>AgentCore Runtime now supports MCP revision 2026-07-28, which removes protocol sessions. What stateless MCP means, how the runtime routes and checks such a server, and a small server you can run.</description>
+      <category>Agentic AI</category>
+      <category>MCP</category>
+      <category>AWS</category>
+      <category>AgentCore</category>
+      <category>agents</category>
+      <category>Streamable HTTP</category>
+      <dc:creator>Sritharan K</dc:creator>
+    </item>
+  </channel>
+</rss>
