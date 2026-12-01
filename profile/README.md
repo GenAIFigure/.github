@@ -60,6 +60,26 @@ Sends LLM work to the discounted deferred tiers of OpenAI and Google, picks the 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://www.genaifigure.com/articles/ternary-bonsai-2-5-27b-tool-calling-model-in-8-gb"><img src="https://www.genaifigure.com/media/ternary-bonsai-2-5-27b-tool-calling-model-in-8-gb/assets/generated-cover.social.png" width="100%" alt="Cover image: Ternary Bonsai 2.5 27B: a 27B tool-calling model in under 8 GB"></a>
+<br>
+<a href="https://www.genaifigure.com/articles/ternary-bonsai-2-5-27b-tool-calling-model-in-8-gb"><b>Ternary Bonsai 2.5 27B: a 27B tool-calling model in under 8 GB</b></a>
+<br>
+1 December 2026
+<br>
+Prism ML packs a 27B agent model into ternary weights at 1.76 bits per weight. What ternary weights are, which GGUF file fits which...
+</td>
+<td width="50%" valign="top">
+<a href="https://www.genaifigure.com/articles/mcp-events-extension-poll-push-webhook"><img src="https://www.genaifigure.com/media/mcp-events-extension-poll-push-webhook/assets/generated-cover.social.png" width="100%" alt="Cover image: MCP events: subscribe to what happens upstream instead of polling a tool"></a>
+<br>
+<a href="https://www.genaifigure.com/articles/mcp-events-extension-poll-push-webhook"><b>MCP events: subscribe to what happens upstream instead of polling a tool</b></a>
+<br>
+30 November 2026
+<br>
+The MCP Events extension (SEP-3415) lets a client subscribe to upstream events and receive them by poll, push or webhook, with cursors...
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://www.genaifigure.com/articles/agent-framework-pypi-compromise-check-and-harden"><img src="https://www.genaifigure.com/media/agent-framework-pypi-compromise-check-and-harden/assets/generated-cover.social.png" width="100%" alt="Cover image: The Agent Framework PyPI compromise: check your environments and harden installs"></a>
 <br>
 <a href="https://www.genaifigure.com/articles/agent-framework-pypi-compromise-check-and-harden"><b>The Agent Framework PyPI compromise: check your environments and harden installs</b></a>
@@ -96,26 +116,6 @@ Thinking Machines released Inkling 2 Mini under Apache 2.0: a 26.4B mixture-of-e
 27 November 2026
 <br>
 Kinference puts one policy-driven endpoint in front of your vLLM pods, routes each request by predicted time to first token and tracks...
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://www.genaifigure.com/articles/token-budgets-per-tenant-llm-gateway"><img src="https://www.genaifigure.com/media/token-budgets-per-tenant-llm-gateway/assets/generated-cover.social.png" width="100%" alt="Cover image: Token budgets per tenant: a small gateway in front of a shared model endpoint"></a>
-<br>
-<a href="https://www.genaifigure.com/articles/token-budgets-per-tenant-llm-gateway"><b>Token budgets per tenant: a small gateway in front of a shared model endpoint</b></a>
-<br>
-26 November 2026
-<br>
-Several teams share one model endpoint. A gateway of about 170 lines of standard-library Python gives each tenant a token rate and a...
-</td>
-<td width="50%" valign="top">
-<a href="https://www.genaifigure.com/articles/how-a-tool-using-agent-works"><img src="https://www.genaifigure.com/media/how-a-tool-using-agent-works/assets/generated-cover.social.png" width="100%" alt="Cover image: The agent loop: how a tool-using agent plans, acts and observes"></a>
-<br>
-<a href="https://www.genaifigure.com/articles/how-a-tool-using-agent-works"><b>The agent loop: how a tool-using agent plans, acts and observes</b></a>
-<br>
-26 November 2026
-<br>
-How a tool-using LLM agent runs, message by message: tool definitions, argument validation, stop conditions, parallel calls, errors and...
 </td>
 </tr>
 </table>
