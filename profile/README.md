@@ -60,6 +60,15 @@ Sends LLM work to the discounted deferred tiers of OpenAI and Google, picks the 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://www.genaifigure.com/articles/llm-serving-continuous-batching-pagedattention"><img src="https://www.genaifigure.com/media/llm-serving-continuous-batching-pagedattention/assets/generated-cover.social.png" width="100%" alt="Cover image: LLM serving: continuous batching and PagedAttention"></a>
+<br>
+<a href="https://www.genaifigure.com/articles/llm-serving-continuous-batching-pagedattention"><b>LLM serving: continuous batching and PagedAttention</b></a>
+<br>
+9 December 2026
+<br>
+How an LLM server keeps a GPU busy: prefill and decode, the size of the KV cache, iteration-level scheduling, paged KV memory, chunked...
+</td>
+<td width="50%" valign="top">
 <a href="https://www.genaifigure.com/articles/transformer-attention-step-by-step"><img src="https://www.genaifigure.com/media/transformer-attention-step-by-step/assets/generated-cover.social.png" width="100%" alt="Cover image: Transformer attention, step by step"></a>
 <br>
 <a href="https://www.genaifigure.com/articles/transformer-attention-step-by-step"><b>Transformer attention, step by step</b></a>
@@ -68,6 +77,8 @@ Sends LLM work to the discounted deferred tiers of OpenAI and Google, picks the 
 <br>
 How a transformer layer computes attention, from embeddings to the output projection: queries, keys and values, scaling, the causal mask...
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://www.genaifigure.com/articles/pdf-to-structured-data-extraction-pipeline"><img src="https://www.genaifigure.com/media/pdf-to-structured-data-extraction-pipeline/assets/generated-cover.social.png" width="100%" alt="Cover image: From PDF to structured data: a document extraction pipeline end to end"></a>
 <br>
@@ -77,8 +88,6 @@ How a transformer layer computes attention, from embeddings to the output projec
 <br>
 How a PDF becomes a validated record: what the file really contains, text layers and OCR, layout and reading order, tables, schema...
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://www.genaifigure.com/articles/ternary-bonsai-2-5-27b-tool-calling-model-in-8-gb"><img src="https://www.genaifigure.com/media/ternary-bonsai-2-5-27b-tool-calling-model-in-8-gb/assets/generated-cover.social.png" width="100%" alt="Cover image: Ternary Bonsai 2.5 27B: a 27B tool-calling model in under 8 GB"></a>
 <br>
@@ -88,6 +97,8 @@ How a PDF becomes a validated record: what the file really contains, text layers
 <br>
 Prism ML packs a 27B agent model into ternary weights at 1.76 bits per weight. What ternary weights are, which GGUF file fits which...
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://www.genaifigure.com/articles/mcp-events-extension-poll-push-webhook"><img src="https://www.genaifigure.com/media/mcp-events-extension-poll-push-webhook/assets/generated-cover.social.png" width="100%" alt="Cover image: MCP events: subscribe to what happens upstream instead of polling a tool"></a>
 <br>
@@ -97,8 +108,6 @@ Prism ML packs a 27B agent model into ternary weights at 1.76 bits per weight. W
 <br>
 The MCP Events extension (SEP-3415) lets a client subscribe to upstream events and receive them by poll, push or webhook, with cursors...
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://www.genaifigure.com/articles/agent-framework-pypi-compromise-check-and-harden"><img src="https://www.genaifigure.com/media/agent-framework-pypi-compromise-check-and-harden/assets/generated-cover.social.png" width="100%" alt="Cover image: The Agent Framework PyPI compromise: check your environments and harden installs"></a>
 <br>
@@ -107,15 +116,6 @@ The MCP Events extension (SEP-3415) lets a client subscribe to upstream events a
 29 November 2026
 <br>
 Two unauthorized agent-framework releases on PyPI ran code at every Python start through a .pth file. How that works, a stdlib script to...
-</td>
-<td width="50%" valign="top">
-<a href="https://www.genaifigure.com/articles/inkling-2-mini-measured-on-a-32-gb-laptop"><img src="https://www.genaifigure.com/media/inkling-2-mini-measured-on-a-32-gb-laptop/assets/generated-cover.social.png" width="100%" alt="Cover image: Inkling 2 Mini on a 32 GB laptop, measured"></a>
-<br>
-<a href="https://www.genaifigure.com/articles/inkling-2-mini-measured-on-a-32-gb-laptop"><b>Inkling 2 Mini on a 32 GB laptop, measured</b></a>
-<br>
-28 November 2026
-<br>
-The vendor says Inkling 2 Mini runs on a 32 GB Apple silicon Mac. I measured it on an M2 Pro with Ollama: load time, prefill and decode...
 </td>
 </tr>
 </table>
