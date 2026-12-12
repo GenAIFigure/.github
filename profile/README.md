@@ -60,6 +60,35 @@ Sends LLM work to the discounted deferred tiers of OpenAI and Google, picks the 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://www.genaifigure.com/articles/claude-async-tools-long-running-tool-calls"><img src="https://www.genaifigure.com/media/claude-async-tools-long-running-tool-calls/assets/generated-cover.social.png" width="100%" alt="Cover image: Claude async tools: keep the agent working while a tool runs"></a>
+<br>
+<a href="https://www.genaifigure.com/articles/claude-async-tools-long-running-tool-calls"><b>Claude async tools: keep the agent working while a tool runs</b></a>
+<br>
+12 December 2026
+<br>
+Async tools on the Claude Messages API let your app answer a slow tool call with a running result and send the outcome later. What...
+</td>
+<td width="50%" valign="top">
+<a href="https://www.genaifigure.com/articles/secrets-in-llm-trace-spans"><img src="https://www.genaifigure.com/media/secrets-in-llm-trace-spans/assets/generated-cover.social.png" width="100%" alt="Cover image: Secrets in your traces: keep API keys out of LLM spans"></a>
+<br>
+<a href="https://www.genaifigure.com/articles/secrets-in-llm-trace-spans"><b>Secrets in your traces: keep API keys out of LLM spans</b></a>
+<br>
+11 December 2026
+<br>
+Two Braintrust SDK advisories show how a tracing wrapper can copy API keys into span metadata. What was affected, what to check now, and...
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.genaifigure.com/articles/databricks-genie-one-mcp-december-default-grant"><img src="https://www.genaifigure.com/media/databricks-genie-one-mcp-december-default-grant/assets/generated-cover.social.png" width="100%" alt="Cover image: Who can call Databricks Genie One MCP after the December default grant?"></a>
+<br>
+<a href="https://www.genaifigure.com/articles/databricks-genie-one-mcp-december-default-grant"><b>Who can call Databricks Genie One MCP after the December default grant?</b></a>
+<br>
+10 December 2026
+<br>
+Databricks is adding a managed policy that gives every account user and service principal EXECUTE on its own MCPs, Genie One included...
+</td>
+<td width="50%" valign="top">
 <a href="https://www.genaifigure.com/articles/llm-serving-continuous-batching-pagedattention"><img src="https://www.genaifigure.com/media/llm-serving-continuous-batching-pagedattention/assets/generated-cover.social.png" width="100%" alt="Cover image: LLM serving: continuous batching and PagedAttention"></a>
 <br>
 <a href="https://www.genaifigure.com/articles/llm-serving-continuous-batching-pagedattention"><b>LLM serving: continuous batching and PagedAttention</b></a>
@@ -67,6 +96,17 @@ Sends LLM work to the discounted deferred tiers of OpenAI and Google, picks the 
 9 December 2026
 <br>
 How an LLM server keeps a GPU busy: prefill and decode, the size of the KV cache, iteration-level scheduling, paged KV memory, chunked...
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.genaifigure.com/articles/bigquery-data-agent-git-to-production"><img src="https://www.genaifigure.com/media/bigquery-data-agent-git-to-production/assets/generated-cover.social.png" width="100%" alt="Cover image: From Git commit to production with a BigQuery data agent"></a>
+<br>
+<a href="https://www.genaifigure.com/articles/bigquery-data-agent-git-to-production"><b>From Git commit to production with a BigQuery data agent</b></a>
+<br>
+8 December 2026
+<br>
+Google Cloud published a blueprint that puts no-code BigQuery data agents under Git and Cloud Build. How the flow works, what each step...
 </td>
 <td width="50%" valign="top">
 <a href="https://www.genaifigure.com/articles/transformer-attention-step-by-step"><img src="https://www.genaifigure.com/media/transformer-attention-step-by-step/assets/generated-cover.social.png" width="100%" alt="Cover image: Transformer attention, step by step"></a>
@@ -76,46 +116,6 @@ How an LLM server keeps a GPU busy: prefill and decode, the size of the KV cache
 6 December 2026
 <br>
 How a transformer layer computes attention, from embeddings to the output projection: queries, keys and values, scaling, the causal mask...
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://www.genaifigure.com/articles/pdf-to-structured-data-extraction-pipeline"><img src="https://www.genaifigure.com/media/pdf-to-structured-data-extraction-pipeline/assets/generated-cover.social.png" width="100%" alt="Cover image: From PDF to structured data: a document extraction pipeline end to end"></a>
-<br>
-<a href="https://www.genaifigure.com/articles/pdf-to-structured-data-extraction-pipeline"><b>From PDF to structured data: a document extraction pipeline end to end</b></a>
-<br>
-3 December 2026
-<br>
-How a PDF becomes a validated record: what the file really contains, text layers and OCR, layout and reading order, tables, schema...
-</td>
-<td width="50%" valign="top">
-<a href="https://www.genaifigure.com/articles/ternary-bonsai-2-5-27b-tool-calling-model-in-8-gb"><img src="https://www.genaifigure.com/media/ternary-bonsai-2-5-27b-tool-calling-model-in-8-gb/assets/generated-cover.social.png" width="100%" alt="Cover image: Ternary Bonsai 2.5 27B: a 27B tool-calling model in under 8 GB"></a>
-<br>
-<a href="https://www.genaifigure.com/articles/ternary-bonsai-2-5-27b-tool-calling-model-in-8-gb"><b>Ternary Bonsai 2.5 27B: a 27B tool-calling model in under 8 GB</b></a>
-<br>
-1 December 2026
-<br>
-Prism ML packs a 27B agent model into ternary weights at 1.76 bits per weight. What ternary weights are, which GGUF file fits which...
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://www.genaifigure.com/articles/mcp-events-extension-poll-push-webhook"><img src="https://www.genaifigure.com/media/mcp-events-extension-poll-push-webhook/assets/generated-cover.social.png" width="100%" alt="Cover image: MCP events: subscribe to what happens upstream instead of polling a tool"></a>
-<br>
-<a href="https://www.genaifigure.com/articles/mcp-events-extension-poll-push-webhook"><b>MCP events: subscribe to what happens upstream instead of polling a tool</b></a>
-<br>
-30 November 2026
-<br>
-The MCP Events extension (SEP-3415) lets a client subscribe to upstream events and receive them by poll, push or webhook, with cursors...
-</td>
-<td width="50%" valign="top">
-<a href="https://www.genaifigure.com/articles/agent-framework-pypi-compromise-check-and-harden"><img src="https://www.genaifigure.com/media/agent-framework-pypi-compromise-check-and-harden/assets/generated-cover.social.png" width="100%" alt="Cover image: The Agent Framework PyPI compromise: check your environments and harden installs"></a>
-<br>
-<a href="https://www.genaifigure.com/articles/agent-framework-pypi-compromise-check-and-harden"><b>The Agent Framework PyPI compromise: check your environments and harden installs</b></a>
-<br>
-29 November 2026
-<br>
-Two unauthorized agent-framework releases on PyPI ran code at every Python start through a .pth file. How that works, a stdlib script to...
 </td>
 </tr>
 </table>
