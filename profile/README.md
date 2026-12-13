@@ -60,6 +60,15 @@ Sends LLM work to the discounted deferred tiers of OpenAI and Google, picks the 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://www.genaifigure.com/articles/gemini-4-cache-write-charge"><img src="https://www.genaifigure.com/media/gemini-4-cache-write-charge/assets/generated-cover.social.png" width="100%" alt="Cover image: Gemini 4 cache writes cost 1.25x from 12 January: when caching still pays"></a>
+<br>
+<a href="https://www.genaifigure.com/articles/gemini-4-cache-write-charge"><b>Gemini 4 cache writes cost 1.25x from 12 January: when caching still pays</b></a>
+<br>
+13 December 2026
+<br>
+From 12 January 2027 every token written to the Gemini 4 implicit cache costs 1.25x the base input rate. Where caching still pays, which...
+</td>
+<td width="50%" valign="top">
 <a href="https://www.genaifigure.com/articles/claude-async-tools-long-running-tool-calls"><img src="https://www.genaifigure.com/media/claude-async-tools-long-running-tool-calls/assets/generated-cover.social.png" width="100%" alt="Cover image: Claude async tools: keep the agent working while a tool runs"></a>
 <br>
 <a href="https://www.genaifigure.com/articles/claude-async-tools-long-running-tool-calls"><b>Claude async tools: keep the agent working while a tool runs</b></a>
@@ -68,6 +77,8 @@ Sends LLM work to the discounted deferred tiers of OpenAI and Google, picks the 
 <br>
 Async tools on the Claude Messages API let your app answer a slow tool call with a running result and send the outcome later. What...
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://www.genaifigure.com/articles/secrets-in-llm-trace-spans"><img src="https://www.genaifigure.com/media/secrets-in-llm-trace-spans/assets/generated-cover.social.png" width="100%" alt="Cover image: Secrets in your traces: keep API keys out of LLM spans"></a>
 <br>
@@ -77,8 +88,6 @@ Async tools on the Claude Messages API let your app answer a slow tool call with
 <br>
 Two Braintrust SDK advisories show how a tracing wrapper can copy API keys into span metadata. What was affected, what to check now, and...
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://www.genaifigure.com/articles/databricks-genie-one-mcp-december-default-grant"><img src="https://www.genaifigure.com/media/databricks-genie-one-mcp-december-default-grant/assets/generated-cover.social.png" width="100%" alt="Cover image: Who can call Databricks Genie One MCP after the December default grant?"></a>
 <br>
@@ -88,6 +97,8 @@ Two Braintrust SDK advisories show how a tracing wrapper can copy API keys into 
 <br>
 Databricks is adding a managed policy that gives every account user and service principal EXECUTE on its own MCPs, Genie One included...
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://www.genaifigure.com/articles/llm-serving-continuous-batching-pagedattention"><img src="https://www.genaifigure.com/media/llm-serving-continuous-batching-pagedattention/assets/generated-cover.social.png" width="100%" alt="Cover image: LLM serving: continuous batching and PagedAttention"></a>
 <br>
@@ -97,8 +108,6 @@ Databricks is adding a managed policy that gives every account user and service 
 <br>
 How an LLM server keeps a GPU busy: prefill and decode, the size of the KV cache, iteration-level scheduling, paged KV memory, chunked...
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://www.genaifigure.com/articles/bigquery-data-agent-git-to-production"><img src="https://www.genaifigure.com/media/bigquery-data-agent-git-to-production/assets/generated-cover.social.png" width="100%" alt="Cover image: From Git commit to production with a BigQuery data agent"></a>
 <br>
@@ -107,15 +116,6 @@ How an LLM server keeps a GPU busy: prefill and decode, the size of the KV cache
 8 December 2026
 <br>
 Google Cloud published a blueprint that puts no-code BigQuery data agents under Git and Cloud Build. How the flow works, what each step...
-</td>
-<td width="50%" valign="top">
-<a href="https://www.genaifigure.com/articles/transformer-attention-step-by-step"><img src="https://www.genaifigure.com/media/transformer-attention-step-by-step/assets/generated-cover.social.png" width="100%" alt="Cover image: Transformer attention, step by step"></a>
-<br>
-<a href="https://www.genaifigure.com/articles/transformer-attention-step-by-step"><b>Transformer attention, step by step</b></a>
-<br>
-6 December 2026
-<br>
-How a transformer layer computes attention, from embeddings to the output projection: queries, keys and values, scaling, the causal mask...
 </td>
 </tr>
 </table>
