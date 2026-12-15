@@ -60,6 +60,26 @@ Sends LLM work to the discounted deferred tiers of OpenAI and Google, picks the 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://www.genaifigure.com/articles/lock-down-local-mcp-server"><img src="https://www.genaifigure.com/media/lock-down-local-mcp-server/assets/generated-cover.social.png" width="100%" alt="Cover image: Lock down a local MCP server: bind address, Host, Origin and shell arguments"></a>
+<br>
+<a href="https://www.genaifigure.com/articles/lock-down-local-mcp-server"><b>Lock down a local MCP server: bind address, Host, Origin and shell arguments</b></a>
+<br>
+15 December 2026
+<br>
+Three recent advisories show the same mistakes in local MCP servers. Build a small server with them in standard-library Python, probe it...
+</td>
+<td width="50%" valign="top">
+<a href="https://www.genaifigure.com/articles/coding-agent-picks-next-optimization"><img src="https://www.genaifigure.com/media/coding-agent-picks-next-optimization/assets/generated-cover.social.png" width="100%" alt="Cover image: Can a coding agent pick which optimization to benchmark next?"></a>
+<br>
+<a href="https://www.genaifigure.com/articles/coding-agent-picks-next-optimization"><b>Can a coding agent pick which optimization to benchmark next?</b></a>
+<br>
+15 December 2026
+<br>
+Coding agents write performance patches fast, but benchmark time is scarce and noisy. Two papers show what should pick the next target...
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://www.genaifigure.com/articles/specter3-128-byte-embeddings-paper-search"><img src="https://www.genaifigure.com/media/specter3-128-byte-embeddings-paper-search/assets/generated-cover.social.png" width="100%" alt="Cover image: Can a 128-byte embedding find the right research paper?"></a>
 <br>
 <a href="https://www.genaifigure.com/articles/specter3-128-byte-embeddings-paper-search"><b>Can a 128-byte embedding find the right research paper?</b></a>
@@ -96,26 +116,6 @@ Async tools on the Claude Messages API let your app answer a slow tool call with
 11 December 2026
 <br>
 Two Braintrust SDK advisories show how a tracing wrapper can copy API keys into span metadata. What was affected, what to check now, and...
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://www.genaifigure.com/articles/databricks-genie-one-mcp-december-default-grant"><img src="https://www.genaifigure.com/media/databricks-genie-one-mcp-december-default-grant/assets/generated-cover.social.png" width="100%" alt="Cover image: Who can call Databricks Genie One MCP after the December default grant?"></a>
-<br>
-<a href="https://www.genaifigure.com/articles/databricks-genie-one-mcp-december-default-grant"><b>Who can call Databricks Genie One MCP after the December default grant?</b></a>
-<br>
-10 December 2026
-<br>
-Databricks is adding a managed policy that gives every account user and service principal EXECUTE on its own MCPs, Genie One included...
-</td>
-<td width="50%" valign="top">
-<a href="https://www.genaifigure.com/articles/llm-serving-continuous-batching-pagedattention"><img src="https://www.genaifigure.com/media/llm-serving-continuous-batching-pagedattention/assets/generated-cover.social.png" width="100%" alt="Cover image: LLM serving: continuous batching and PagedAttention"></a>
-<br>
-<a href="https://www.genaifigure.com/articles/llm-serving-continuous-batching-pagedattention"><b>LLM serving: continuous batching and PagedAttention</b></a>
-<br>
-9 December 2026
-<br>
-How an LLM server keeps a GPU busy: prefill and decode, the size of the KV cache, iteration-level scheduling, paged KV memory, chunked...
 </td>
 </tr>
 </table>
