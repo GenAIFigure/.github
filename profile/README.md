@@ -60,6 +60,15 @@ Sends LLM work to the discounted deferred tiers of OpenAI and Google, picks the 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://www.genaifigure.com/articles/databricks-genie-agent-learns-revenue"><img src="https://www.genaifigure.com/media/databricks-genie-agent-learns-revenue/assets/generated-cover.social.png" width="100%" alt="Cover image: How does a Databricks Genie agent learn what &quot;revenue&quot; means?"></a>
+<br>
+<a href="https://www.genaifigure.com/articles/databricks-genie-agent-learns-revenue"><b>How does a Databricks Genie agent learn what &quot;revenue&quot; means?</b></a>
+<br>
+16 December 2026
+<br>
+Metric views, knowledge store expressions, example SQL, instructions and Genie Ontology all teach Genie a business term. What each lever...
+</td>
+<td width="50%" valign="top">
 <a href="https://www.genaifigure.com/articles/lock-down-local-mcp-server"><img src="https://www.genaifigure.com/media/lock-down-local-mcp-server/assets/generated-cover.social.png" width="100%" alt="Cover image: Lock down a local MCP server: bind address, Host, Origin and shell arguments"></a>
 <br>
 <a href="https://www.genaifigure.com/articles/lock-down-local-mcp-server"><b>Lock down a local MCP server: bind address, Host, Origin and shell arguments</b></a>
@@ -68,6 +77,8 @@ Sends LLM work to the discounted deferred tiers of OpenAI and Google, picks the 
 <br>
 Three recent advisories show the same mistakes in local MCP servers. Build a small server with them in standard-library Python, probe it...
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://www.genaifigure.com/articles/coding-agent-picks-next-optimization"><img src="https://www.genaifigure.com/media/coding-agent-picks-next-optimization/assets/generated-cover.social.png" width="100%" alt="Cover image: Can a coding agent pick which optimization to benchmark next?"></a>
 <br>
@@ -77,8 +88,6 @@ Three recent advisories show the same mistakes in local MCP servers. Build a sma
 <br>
 Coding agents write performance patches fast, but benchmark time is scarce and noisy. Two papers show what should pick the next target...
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://www.genaifigure.com/articles/specter3-128-byte-embeddings-paper-search"><img src="https://www.genaifigure.com/media/specter3-128-byte-embeddings-paper-search/assets/generated-cover.social.png" width="100%" alt="Cover image: Can a 128-byte embedding find the right research paper?"></a>
 <br>
@@ -88,6 +97,8 @@ Coding agents write performance patches fast, but benchmark time is scarce and n
 <br>
 Ai2&#x27;s SPECTER3 embeds papers so that 1,024 sign bits, 128 bytes per paper, still rank well. How the codes work, what Ai2 reports, and a...
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://www.genaifigure.com/articles/gemini-4-cache-write-charge"><img src="https://www.genaifigure.com/media/gemini-4-cache-write-charge/assets/generated-cover.social.png" width="100%" alt="Cover image: Gemini 4 cache writes cost 1.25x from 12 January: when caching still pays"></a>
 <br>
@@ -97,8 +108,6 @@ Ai2&#x27;s SPECTER3 embeds papers so that 1,024 sign bits, 128 bytes per paper, 
 <br>
 From 12 January 2027 every token written to the Gemini 4 implicit cache costs 1.25x the base input rate. Where caching still pays, which...
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://www.genaifigure.com/articles/claude-async-tools-long-running-tool-calls"><img src="https://www.genaifigure.com/media/claude-async-tools-long-running-tool-calls/assets/generated-cover.social.png" width="100%" alt="Cover image: Claude async tools: keep the agent working while a tool runs"></a>
 <br>
@@ -107,15 +116,6 @@ From 12 January 2027 every token written to the Gemini 4 implicit cache costs 1.
 12 December 2026
 <br>
 Async tools on the Claude Messages API let your app answer a slow tool call with a running result and send the outcome later. What...
-</td>
-<td width="50%" valign="top">
-<a href="https://www.genaifigure.com/articles/secrets-in-llm-trace-spans"><img src="https://www.genaifigure.com/media/secrets-in-llm-trace-spans/assets/generated-cover.social.png" width="100%" alt="Cover image: Secrets in your traces: keep API keys out of LLM spans"></a>
-<br>
-<a href="https://www.genaifigure.com/articles/secrets-in-llm-trace-spans"><b>Secrets in your traces: keep API keys out of LLM spans</b></a>
-<br>
-11 December 2026
-<br>
-Two Braintrust SDK advisories show how a tracing wrapper can copy API keys into span metadata. What was affected, what to check now, and...
 </td>
 </tr>
 </table>
