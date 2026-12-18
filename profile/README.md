@@ -60,6 +60,35 @@ Sends LLM work to the discounted deferred tiers of OpenAI and Google, picks the 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://www.genaifigure.com/articles/copilot-decision-models-cli-sdk"><img src="https://www.genaifigure.com/media/copilot-decision-models-cli-sdk/assets/generated-cover.social.png" width="100%" alt="Cover image: Decision models in GitHub Copilot: typed answers for scripts and workflows"></a>
+<br>
+<a href="https://www.genaifigure.com/articles/copilot-decision-models-cli-sdk"><b>Decision models in GitHub Copilot: typed answers for scripts and workflows</b></a>
+<br>
+18 December 2026
+<br>
+GitHub Copilot now answers yes/no, multiple-choice and scoring questions with probabilities. What the preview offers in the SDK and the...
+</td>
+<td width="50%" valign="top">
+<a href="https://www.genaifigure.com/articles/document-intelligence-content-understanding-one-product"><img src="https://www.genaifigure.com/media/document-intelligence-content-understanding-one-product/assets/generated-cover.social.png" width="100%" alt="Cover image: Azure Document Intelligence and Content Understanding become one product: what to use now"></a>
+<br>
+<a href="https://www.genaifigure.com/articles/document-intelligence-content-understanding-one-product"><b>Azure Document Intelligence and Content Understanding become one product: what to use now</b></a>
+<br>
+17 December 2026
+<br>
+The two Azure document services now share one Studio and one catalog, but the APIs stay separate. Which analyzer to pick, what to set for...
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.genaifigure.com/articles/freehand-agent-manages-its-own-context"><img src="https://www.genaifigure.com/media/freehand-agent-manages-its-own-context/assets/generated-cover.social.png" width="100%" alt="Cover image: Freehand on Agent Framework: one bash tool and a model that manages its own context"></a>
+<br>
+<a href="https://www.genaifigure.com/articles/freehand-agent-manages-its-own-context"><b>Freehand on Agent Framework: one bash tool and a model that manages its own context</b></a>
+<br>
+16 December 2026
+<br>
+Freehand gives a model one bash tool, an editable conversation file and a cost meter, and leaves the rest to the model. How the Agent...
+</td>
+<td width="50%" valign="top">
 <a href="https://www.genaifigure.com/articles/databricks-genie-agent-learns-revenue"><img src="https://www.genaifigure.com/media/databricks-genie-agent-learns-revenue/assets/generated-cover.social.png" width="100%" alt="Cover image: How does a Databricks Genie agent learn what &quot;revenue&quot; means?"></a>
 <br>
 <a href="https://www.genaifigure.com/articles/databricks-genie-agent-learns-revenue"><b>How does a Databricks Genie agent learn what &quot;revenue&quot; means?</b></a>
@@ -68,6 +97,8 @@ Sends LLM work to the discounted deferred tiers of OpenAI and Google, picks the 
 <br>
 Metric views, knowledge store expressions, example SQL, instructions and Genie Ontology all teach Genie a business term. What each lever...
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://www.genaifigure.com/articles/lock-down-local-mcp-server"><img src="https://www.genaifigure.com/media/lock-down-local-mcp-server/assets/generated-cover.social.png" width="100%" alt="Cover image: Lock down a local MCP server: bind address, Host, Origin and shell arguments"></a>
 <br>
@@ -77,8 +108,6 @@ Metric views, knowledge store expressions, example SQL, instructions and Genie O
 <br>
 Three recent advisories show the same mistakes in local MCP servers. Build a small server with them in standard-library Python, probe it...
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://www.genaifigure.com/articles/coding-agent-picks-next-optimization"><img src="https://www.genaifigure.com/media/coding-agent-picks-next-optimization/assets/generated-cover.social.png" width="100%" alt="Cover image: Can a coding agent pick which optimization to benchmark next?"></a>
 <br>
@@ -87,35 +116,6 @@ Three recent advisories show the same mistakes in local MCP servers. Build a sma
 15 December 2026
 <br>
 Coding agents write performance patches fast, but benchmark time is scarce and noisy. Two papers show what should pick the next target...
-</td>
-<td width="50%" valign="top">
-<a href="https://www.genaifigure.com/articles/specter3-128-byte-embeddings-paper-search"><img src="https://www.genaifigure.com/media/specter3-128-byte-embeddings-paper-search/assets/generated-cover.social.png" width="100%" alt="Cover image: Can a 128-byte embedding find the right research paper?"></a>
-<br>
-<a href="https://www.genaifigure.com/articles/specter3-128-byte-embeddings-paper-search"><b>Can a 128-byte embedding find the right research paper?</b></a>
-<br>
-14 December 2026
-<br>
-Ai2&#x27;s SPECTER3 embeds papers so that 1,024 sign bits, 128 bytes per paper, still rank well. How the codes work, what Ai2 reports, and a...
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://www.genaifigure.com/articles/gemini-4-cache-write-charge"><img src="https://www.genaifigure.com/media/gemini-4-cache-write-charge/assets/generated-cover.social.png" width="100%" alt="Cover image: Gemini 4 cache writes cost 1.25x from 12 January: when caching still pays"></a>
-<br>
-<a href="https://www.genaifigure.com/articles/gemini-4-cache-write-charge"><b>Gemini 4 cache writes cost 1.25x from 12 January: when caching still pays</b></a>
-<br>
-13 December 2026
-<br>
-From 12 January 2027 every token written to the Gemini 4 implicit cache costs 1.25x the base input rate. Where caching still pays, which...
-</td>
-<td width="50%" valign="top">
-<a href="https://www.genaifigure.com/articles/claude-async-tools-long-running-tool-calls"><img src="https://www.genaifigure.com/media/claude-async-tools-long-running-tool-calls/assets/generated-cover.social.png" width="100%" alt="Cover image: Claude async tools: keep the agent working while a tool runs"></a>
-<br>
-<a href="https://www.genaifigure.com/articles/claude-async-tools-long-running-tool-calls"><b>Claude async tools: keep the agent working while a tool runs</b></a>
-<br>
-12 December 2026
-<br>
-Async tools on the Claude Messages API let your app answer a slow tool call with a running result and send the outcome later. What...
 </td>
 </tr>
 </table>
